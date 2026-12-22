@@ -1,0 +1,18 @@
+minikube start --cpus=2 --memory=4096
+minikube status
+minikube addons enable dashboard
+minikube dashboard
+
+kubectl apply -f deployment.yaml
+kubectl apply -f service.yaml
+kubectl get pods
+kubectl get nodes
+kubectl get svc
+kubectl get pods
+kubectl logs <pod-name> for example for pods onlu kubectl logs nginx-deployment-xxxxxxxxxx-xxxxx
+kubectl describe pod <pod-name>
+minikube service nginx-service
+
+
+
+kubectl apply -f deployment.yaml
